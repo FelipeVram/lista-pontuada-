@@ -4,7 +4,7 @@ int main()
 {
 int N;
 inicio:
-printf("digite o valor de K: ");
+printf("digite o valor de N: ");
 scanf("%d", &N);
 
 if (N == 1){
